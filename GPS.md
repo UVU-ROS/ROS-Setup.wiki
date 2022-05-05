@@ -1,0 +1,1 @@
+# TODO explain what we know about the GPS on the robot, including some mysteries left unsolved
