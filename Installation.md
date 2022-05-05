@@ -1,0 +1,1 @@
+# TODO explain some of the pitfalls with installation, including version requirements for kinetic/ubuntu communication
