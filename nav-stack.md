@@ -1,0 +1,1 @@
+# explain my thoughts about recreating the navstack
